@@ -1,0 +1,256 @@
+/* =============================================================
+   --- Estilos Base y Tipografía (Foco en suavidad) --- 
+   ============================================================= */
+body {
+    font-family: 'Century Gothic', 'Open Sans', Arial, sans-serif; 
+    background-color: #FFFCFC; /* Blanco suave y cálido */
+    margin: 0;
+    padding: 0;
+    color: #4A4A4A; /* Texto gris oscuro suave */
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: #F06292; /* Rosa Coral para encabezados */
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+h1 { font-size: 2.4rem; }
+h2 { font-size: 1.8rem; }
+
+
+/* =============================================================
+   --- Navbar (Barra de Navegación) --- 
+   ============================================================= */
+nav {
+    background-color: #F06292; /* Rosa Primario */
+    color: white;
+    padding: 1rem 3rem;
+    box-shadow: 0 4px 15px rgba(240, 98, 146, 0.4); /* Sombra con color primario */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+nav ul li {
+    margin-left: 25px; 
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    transition: background 0.3s, border-radius 0.3s;
+    border-radius: 20px; /* Botones de menú redondeados */
+    font-weight: 600;
+}
+
+nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.3); /* Sutil efecto hover */
+}
+
+
+/* =============================================================
+   --- Contenedor y Grid --- 
+   ============================================================= */
+.main-container {
+    max-width: 1250px; 
+    margin: 50px auto;
+    padding: 0 30px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 35px; /* Más espacio */
+}
+
+
+/* =============================================================
+   --- Tarjetas (Cards) --- 
+   ============================================================= */
+.card {
+    background-color: #ffffff;
+    border-radius: 15px; /* Más redondeado */
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08); 
+    padding: 35px;
+    transition: all 0.3s ease;
+    border: 1px solid #FFECF0; /* Borde muy sutil */
+}
+
+.card:hover {
+    transform: translateY(-4px); /* Efecto más pronunciado */
+    box-shadow: 0 10px 35px rgba(240, 98, 146, 0.2); /* Sombra de color al hacer hover */
+}
+
+.card.full-width {
+    grid-column: 1 / -1;
+}
+
+
+/* =============================================================
+   --- Formularios e Inputs --- 
+   ============================================================= */
+label {
+    display: block;
+    margin: 20px 0 8px;
+    font-weight: 600;
+    color: #F06292; /* Color de label en rosa */
+    font-size: 1rem;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 12px;
+    border: 2px solid #E0E0E0; /* Borde más grueso y claro */
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    color: #4A4A4A;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #4DB6AC; /* Acento menta al enfocar */
+    box-shadow: 0 0 0 0.3rem rgba(77, 182, 172, 0.3); 
+    outline: none;
+}
+
+
+/* =============================================================
+   --- Botones (Acción) --- 
+   ============================================================= */
+button, .btn {
+    width: 100%;
+    padding: 15px; 
+    background: linear-gradient(45deg, #4DB6AC, #64B5F6); /* Degradado suave */
+    color: white;
+    border: none;
+    border-radius: 30px; /* Botones tipo píldora */
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    margin-top: 20px;
+    text-align: center;
+    text-decoration: none;
+    display: block;
+}
+
+button:hover, .btn:hover {
+    background: linear-gradient(45deg, #64B5F6, #4DB6AC);
+    transform: scale(1.02); /* Efecto de crecimiento sutil */
+}
+
+.btn-secondary {
+    background: #FFEBEE; /* Fondo rosa pastel muy suave */
+    color: #F06292;
+    border: 1px solid #F06292;
+    box-shadow: none;
+}
+
+.btn-secondary:hover {
+    background-color: #F06292;
+    color: white;
+    transform: scale(1.02);
+}
+
+/* Botón de Login en la landing page */
+.login-button {
+    display: inline-block;
+    width: auto;
+    padding: 15px 40px;
+    border-radius: 30px; 
+    margin-top: 30px;
+    background: linear-gradient(45deg, #F06292, #FF80AB); /* Degradado en rosa */
+}
+
+
+/* =============================================================
+   --- Contenido Público y Tablas --- 
+   ============================================================= */
+.welcome-box {
+    background: linear-gradient(180deg, #FFFFFF, #FFF0F5); /* Fondo degradado suave */
+    padding: 60px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+    max-width: 900px;
+}
+
+.welcome-box h1 {
+    color: #F06292;
+    font-size: 2.8rem;
+}
+
+.welcome-img {
+    border-radius: 15px;
+}
+
+/* Tablas */
+table {
+    border-collapse: separate; 
+    border-spacing: 0;
+    margin-top: 30px;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden; 
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+table th, table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #F8F8F8; 
+}
+
+table th {
+    background-color: #F06292; 
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+}
+
+table tr:nth-child(even) {
+    background-color: #FFF0F5; /* Rayado rosa muy suave */
+}
+
+table tr:hover {
+    background-color: #E0F2F1; /* Resalte en menta muy claro al pasar el ratón */
+}
+
+/* Resultados de Búsqueda */
+#live-search-results {
+    margin-top: 25px;
+    background: #FFF0F5;
+    border-radius: 10px;
+}
+
+#live-search-results ul {
+    border: 1px solid #F06292;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#live-search-results li {
+    padding: 15px;
+    transition: background 0.2s;
+    background: #FFFFFF;
+}
+
+#live-search-results li:hover {
+    background: #FCE4EC; /* Rosa más intenso al hacer hover */
+    cursor: pointer;
+}
